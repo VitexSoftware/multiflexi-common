@@ -1,0 +1,3 @@
+# /etc/logrotate.d/multiflexi moved to multiflexi-web (multiflexi.logrotate);
+# the orphaned copy makes logrotate fail with "duplicate log entry".
+rm_conffile /etc/logrotate.d/multiflexi 2.3.4.41~ multiflexi

@@ -5,6 +5,10 @@ multiflexi (2.3.4) UNRELEASED; urgency=medium
     (5212df6) that left only `addgroup --system multiflexi`. Fixes
     recurring "chown: invalid user: 'multiflexi:...'" failures in
     dependent packages' postinst scripts on fresh installs/CI.
+  * debian/multiflexi.maintscript: remove the obsolete
+    /etc/logrotate.d/multiflexi conffile on upgrade. It duplicated
+    multiflexi-web's multiflexi.logrotate and made logrotate.service fail
+    with "duplicate log entry" (Redmine #20826).
   * Version bumped above the already-installed 2.3.3.x on production so
     this rebuilt package supersedes it on upgrade.
 

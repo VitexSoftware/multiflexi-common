@@ -8,6 +8,7 @@ Homepage: https://github.com/VitexSoftware/multiflexi-common
 
 Package: multiflexi
 Multi-Arch: foreign
+Pre-Depends: ${misc:Pre-Depends}
 Depends: ${misc:Depends},
  multiflexi-common,
 Recommends: multiflexi-scheduler, multiflexi-web|multiflexi-web5, muliflexi-executor, multiflexi-housekeeper
