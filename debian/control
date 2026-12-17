@@ -8,6 +8,7 @@ Homepage: https://github.com/VitexSoftware/multiflexi-common
 
 Package: multiflexi
 Multi-Arch: foreign
+Replaces: multiflexi-web (<< 2.3.2~)
 Pre-Depends: ${misc:Pre-Depends}
 Depends: ${misc:Depends},
  multiflexi-common,
