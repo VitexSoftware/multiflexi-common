@@ -108,15 +108,13 @@ configure)
     if [ "$DISABLE_BANNER" = "true" ]; then
         # Remove existing DISABLE_CONSENT_BANNER line and add new one
         if [ -f "$ENV_FILE" ]; then
-            grep -v "^DISABLE_CONSENT_BANNER=" "$ENV_FILE" > "$ENV_FILE.tmp" || true
-            mv "$ENV_FILE.tmp" "$ENV_FILE"
+            sed -i '/^DISABLE_CONSENT_BANNER=/d' "$ENV_FILE"
         fi
         echo "DISABLE_CONSENT_BANNER=true" >> "$ENV_FILE"
     else
         # Remove DISABLE_CONSENT_BANNER if user chose not to disable
         if [ -f "$ENV_FILE" ]; then
-            grep -v "^DISABLE_CONSENT_BANNER=" "$ENV_FILE" > "$ENV_FILE.tmp" || true
-            mv "$ENV_FILE.tmp" "$ENV_FILE"
+            sed -i '/^DISABLE_CONSENT_BANNER=/d' "$ENV_FILE"
         fi
     fi
 
